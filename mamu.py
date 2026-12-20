@@ -9,7 +9,7 @@ header {visibility: hidden;}
 st.markdown(hide_style, unsafe_allow_html=True)
 from PIL import Image
 
-st.set_page_config(page_title="For Mamu Jan❤️", page_icon="?")
+st.set_page_config(page_title="For Mamu Jan❤️", page_icon="💐")
 
 st.markdown("""
 <style>
@@ -29,111 +29,105 @@ if "opened" not in st.session_state:
 
 if not st.session_state.opened:
     st.markdown("<br><br>", unsafe_allow_html=True)
-    st.markdown("### 🎈 🎀 🎈")
-    st.markdown("# Happy one year of us 🎂")
-    st.markdown("##  MOONHASI ❤️")
+    st.markdown("### 🍒 🎀 🍒")
+    st.markdown("# Thank_You")
+    st.markdown("##  Sir G ❣️")
     st.markdown("<br>", unsafe_allow_html=True)
-    st.markdown("# 🎂")
-    st.markdown("### 🕯️🕯️🕯️")
+    st.markdown("# 🍒🍒🍒🍒🍒🍒🍒")
+    st.markdown("###👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓")
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown("**SURPRISE FOR YOU...**")
     if st.button("👇 Tap To Open 👇"):
         st.session_state.opened = True
         st.rerun()
-    st.markdown("<br><br>")
-    st.markdown("From Your Muna 💌")
+    st.markdown("")
+    st.markdown("From Your Niece✨️")
 
-else:
-    st.markdown("### 🎉 ✨ 💖 ✨ 🎉")
-    st.title("For You, Just Because 🤍")
-    st.markdown("**My Favourite Person, My Everything**")
-    st.markdown("### ✨ 10 January ✨")
-
-
-    try:
-        img = Image.open("haseeb3.jpg")
-        st.image(img, caption="Our Fav Moment ❤️🎂", width=300)
-    except:
-        st.write("")
+    else:
+    st.markdown("### 🌎🌻🌻🌸⚘️⚘️")
+    st.title("For You, Just Because🫀")
+    st.markdown("**My Supporter🙌, My Gardian🫶**")
+    st.markdown("### ✨ Love you Mamu✨")
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
-    Do you know, sometimes I think about how I was before I met you? 🤔
-    Maybe I was just going on with my life, laughing, everything was fine... but there was something incomplete that even I didn't know about. 🫥
+    Dear Mamu,*
 
-    Then you came. And I understood what was missing. 🧩
+Today, as I stand here as a graduate, my heart is overflowing with gratitude, and there is only one person I want to thank from the depths of my soul — YOU! 🎓✨
 
-    There is one habit of yours that I love the most - you try. ✨
-    In everything, in every little thing. You don't pretend to be perfect, you just try with a sincere heart, and that is what makes you different from everyone else. 💎
+You were not just my Mamu, you were my guardian, my protector, my biggest supporter, and my safest place in this whole world. 🌍💖 When life felt heavy and the road felt impossible, you held my hand and never let me feel alone for even a single second. You stood beside me like a strong wall, and because of your endless love and sacrifices, I was able to complete my graduation.
 
-    With you, I am not scared that I will talk too much or feel too much. You don't judge me, you understand me. And isn't understanding the biggest form of love? 🫂
+I know very well how much you have done for me financially and emotionally. You never complained, you never made me feel like a burden, you just kept giving and giving with a smile on your face. 🥺🙏 Your support was not just money, it was hope, it was courage, it was the belief that "Muna, you can do it!"
+
+Mamu, you are the reason behind my success. Every degree, every achievement, every dream that came true today — it has your name written on it in golden letters. ✨🏆 You filled the empty spaces of my life with so much love that I never felt incomplete.
+
+I promise you, I will make you proud every single day of my life. I will never forget what you did for me. Thank you for being my father figure, my best friend, my guardian angel, and the most beautiful blessing of my life. 🤍
+
+I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍♂️💐❤️
+
+*With all my love and respect,*
+*Your Niece* 🩷✨️
+    
+      🫂
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
     st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-    st.markdown("### Texts That Make Me Laugh 😂📱")
+    st.markdown("### Texts That gives me Courage😂📱")
     st.markdown("""
-    **"So gaya tha"** 😴
-    *"but you were online 2 minutes ago"*
+    **"beti thanda dhood pee kar so jao✨️🫶"** 😴
+    
+    **"tension q leti ho betii "**🫀
 
-    **"Bhool gaya tha"** 🙄
+    **"beti main sb sambhal ln ga"** 📵💪
 
-    **"Abi call nae kar sakta"** 📵
+    **"Allah sb khair karain gy mera beta"** 🌎🫶
 
-    **"Mobile mama k pass tha net k liye"** 📶😂
+    **"Darood pak parho dill ko sakon mily ga"** ✨️🫀
 
-    **"Main dost k saath hun"** 👬
-
-    **"Kaam kar raha"** 💼
+    **"Kaam kar raha, free ho kar call back karta"** 💼🥰
 
     **"Call?"** 📞
 
-    **"1 sec ki video call"** 🥹📹
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
     st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-    st.markdown("### Texts That Show My Childish Behaviour 🙈💕")
+    st.markdown("### Texts That Show how I share my problems  🙈💕")
     st.markdown("""
-    **"Main bat nae karni."** 😤
-    *...aur 2 minute baad khud hi message kar deti hun*
+    **"Mamu aj chachu ny dant diya "** 😤
+    
 
-    **"Mujhe photos share karain"** 📸
+    **"Mujhe kch passy chaey thy mamu"** 🙊
 
-    **"Main nae bol rhi ap se"** 🙊
+    **"mamu mujy assignment karnii haii ap kar dain naw "** 😡
 
-    **"Main naraz hun"** 😡
-
-    **"Ap mera khayal nae rakhte"** 🥺
-
-    **"Ap ignore karte"** 😒
-
-    **"Online ho kar bhi mere msgs seen nae karte"** 👀💔
-
-    **"Agr apne meri bat nae maani tu main ro parun gi"** 😭
+    **"mamu ya check kar dain thk bani haii"** 🥺
+    
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
-    I know, I am a little childish sometimes. Thori si ziddi, thori si drama wali. Lekin ye sab isliye hai kyunki tum mere liye itne important ho. 🫠❤️
-    Thank you for handling my childish side with so much patience. Tum gussa nahi karte, tum manate ho. Aur isi liye tum mere ho. 🫶
+    I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
+    Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
 
     I will choose you in every new version too. 🔄❤️
-    You are not just a one-day happiness for me, you have become my daily habit - like morning tea, like a prayer at night. ☕🤲
+    I only trust you, i know in every phase of life you always stand with me. 🫶🌎
+    You never let me down. And forever you take a good decision for my best life✨️
 
-    **You are that page of my story that I want to read again and again. 📖❤️**
-    **- Muna**
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
     if st.button("🎁 Tap Here - Surprise Hai"):
-        st.balloons()
-        st.success("I Choose You, Today, Tomorrow, Forever! ❤️")
-        st.write("From Your Muna 💌 - 22 January Forever!")
+        try:
+           img = Image.open("mamu.jpg")
+           st.image(img, caption="Our Fav Moment ✨️👩‍🎓", width=300)
+        except:
+           st.write("")
+           st.success("Thank-you & Love u Forever! ❤️")
+           st.write("From Your Muna👩‍🎓-")
 
     st.markdown("---")
-    st.markdown("### 🎈 Make A Wish 🎈")
-    st.markdown("close your eyes and make a wish!")
-    st.markdown("## 🎂 🕯️🕯️🕯️")
+    
     st.markdown("Made with all my love - Muna ❤️")
