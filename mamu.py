@@ -71,11 +71,11 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
     
       
     """)
-    st.markdown('</div>', unsafe_allow_html=True)
+ st.markdown('</div>', unsafe_allow_html=True)
 
-    st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-    st.markdown("### Texts That gives me Courage🫶🌏")
-    st.markdown("""
+ st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+ st.markdown("### Texts That gives me Courage🫶🌏")
+ st.markdown("""
     **"beti thanda dhood pee kar so jao✨️🫶"** 😴
     
     **"tension q leti ho betii "**🫀
@@ -91,11 +91,10 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
     **"Call?"** 📞
 
     """)
-    st.markdown('</div>', unsafe_allow_html=True)
-
-    st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-    st.markdown("### Texts That Show how I share my problems  🙈💕")
-    st.markdown("""
+ st.markdown('</div>', unsafe_allow_html=True)
+ st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+ st.markdown("### Texts That Show how I share my problems  🙈💕")
+ st.markdown("""
     **"Mamu aj chachu ny dant diya "** 😤
     
 
@@ -106,10 +105,10 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
     **"mamu ya check kar dain thk bani haii"** 🥺
     
     """)
-    st.markdown('</div>', unsafe_allow_html=True)
+ st.markdown('</div>', unsafe_allow_html=True)
 
-    st.markdown('<div class="white-box">', unsafe_allow_html=True)
-    st.markdown("""
+ st.markdown('<div class="white-box">', unsafe_allow_html=True)
+ st.markdown("""
     I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
     Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
 
@@ -118,7 +117,7 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
     You never let me down. And forever you take a good decision for my best life✨️
 
     """)
-    st.markdown('</div>', unsafe_allow_html=True)
+  st.markdown('</div>', unsafe_allow_html=True)
 
     if st.button("🎁 Tap Here - Surprise Hai"):
         try:
