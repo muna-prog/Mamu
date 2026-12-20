@@ -116,7 +116,7 @@ else:
 
       """)
       st.markdown('</div>', unsafe_allow_html=True)
-if st.button("🎁 Tap Here - Surprise Hai"):
+      if st.button("🎁 Tap Here - Surprise Hai"):
         try:
            img = Image.open("mamu.jpg")
            st.image(img, caption="Our Fav Moment ✨️👩‍🎓", width=300)
