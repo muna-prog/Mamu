@@ -38,16 +38,16 @@ if not st.session_state.opened:
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown("**SURPRISE FOR YOU...**")
     if st.button("👇 Tap To Open 👇"):
-        st.session_state.opened = True
-        st.rerun()
-    st.markdown("")
-    st.markdown("From Your Niece✨️")
+       st.session_state.opened = True
+       st.rerun()
+       st.markdown("")
+       st.markdown("From Your Niece✨️")
 
     else:
-    st.markdown("### 🌎🌻🌻🌸⚘️⚘️")
-    st.title("For You, Just Because🫀")
-    st.markdown("**My Supporter🙌, My Gardian🫶**")
-    st.markdown("### ✨ Love you Mamu✨")
+       st.markdown("### 🌎🌻🌻🌸⚘️⚘️")
+       st.title("For You, Just Because🫀")
+       st.markdown("**My Supporter🙌, My Gardian🫶**")
+       st.markdown("### ✨ Love you Mamu✨")
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
