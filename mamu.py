@@ -50,8 +50,8 @@ else:
        st.markdown("**My Supporter🙌, My Gardian🫶**")
        st.markdown("### ✨ Love you Mamu✨")
 
-    st.markdown('<div class="white-box">', unsafe_allow_html=True)
-    st.markdown("""
+st.markdown('<div class="white-box">', unsafe_allow_html=True)
+st.markdown("""
     *Dear Mamu,*
 
 Today, as I stand here as a graduate, my heart is overflowing with gratitude, and there is only one person I want to thank from the depths of my soul — YOU! 🎓✨
