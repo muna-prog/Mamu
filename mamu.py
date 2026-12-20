@@ -50,71 +50,72 @@ else:
        st.markdown("**My Supporter🙌, My Gardian🫶**")
        st.markdown("### ✨ Love you Mamu✨")
 
-st.markdown('<div class="white-box">', unsafe_allow_html=True)
-st.markdown("""
-    *Dear Mamu,*
+       st.markdown('<div class="white-box">', unsafe_allow_html=True)
+       st.markdown("""
+       *Dear Mamu,*
 
-Today, as I stand here as a graduate, my heart is overflowing with gratitude, and there is only one person I want to thank from the depths of my soul — YOU! 🎓✨
+       Today, as I stand here as a graduate, my heart is overflowing with gratitude, and there is only one person I want to thank from the depths of my soul — YOU! 🎓✨
 
-You were not just my Mamu, you were my guardian, my protector, my biggest supporter, and my safest place in this whole world. 🌍💖 When life felt heavy and the road felt impossible, you held my hand and never let me feel alone for even a single second. You stood beside me like a strong wall, and because of your endless love and sacrifices, I was able to complete my graduation.
+       You were not just my Mamu, you were my guardian, my protector, my biggest supporter, and my safest place in this whole world. 🌍💖 When life felt heavy and the road felt impossible, you held my hand and never let me feel alone for even a single second. You stood beside me like a strong wall, and because of your endless love and sacrifices, I was able to complete my graduation.
 
-I know very well how much you have done for me financially and emotionally. You never complained, you never made me feel like a burden, you just kept giving and giving with a smile on your face. 🥺🙏 Your support was not just money, it was hope, it was courage, it was the belief that "Muna, you can do it!"
+       I know very well how much you have done for me financially and emotionally. You never complained, you never made me feel like a burden, you just kept giving and giving with a smile on your face. 🥺🙏 Your support was not just money, it was hope, it was courage, it was the belief that "Muna, you can do it!"
 
-Mamu, you are the reason behind my success. Every degree, every achievement, every dream that came true today — it has your name written on it in golden letters. ✨🏆 You filled the empty spaces of my life with so much love that I never felt incomplete.
+       Mamu, you are the reason behind my success. Every degree, every achievement, every dream that came true today — it has your name written on it in golden letters. ✨🏆 You filled the empty spaces of my life with so much love that I never felt incomplete.
 
-I promise you, I will make you proud every single day of my life. I will never forget what you did for me. Thank you for being my father figure, my best friend, my guardian angel, and the most beautiful blessing of my life. 🤍
+       I promise you, I will make you proud every single day of my life. I will never forget what you did for me. Thank you for being my father figure, my best friend, my guardian angel, and the most beautiful blessing of my life. 🤍
 
-I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍♂️💐❤️
+       I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍♂️💐❤️
 
-*With all my love and respect,*
-*Your Niece* 🩷✨️
-    """)
-st.markdown('</div>', unsafe_allow_html=True)
+      *With all my love and respect,*
+      *Your Niece* 🩷✨️
+      
+       """)
+      st.markdown('</div>', unsafe_allow_html=True)
 
-st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-st.markdown("### Texts That gives me Courage🫶🌏")
-st.markdown("""
-    **"beti thanda dhood pee kar so jao✨️🫶"** 😴
+      st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+      st.markdown("### Texts That gives me Courage🫶🌏")
+      st.markdown("""
+      **"beti thanda dhood pee kar so jao✨️🫶"** 😴
     
-    **"tension q leti ho betii "**🫀
+      **"tension q leti ho betii "**🫀
 
-    **"beti main sb sambhal ln ga"** 📵💪
+      **"beti main sb sambhal ln ga"** 📵💪
 
-    **"Allah sb khair karain gy mera beta"** 🌎🫶
+      **"Allah sb khair karain gy mera beta"** 🌎🫶
 
-    **"Darood pak parho dill ko sakon mily ga"** ✨️🫀
+      **"Darood pak parho dill ko sakon mily ga"** ✨️🫀
 
-    **"Kaam kar raha, free ho kar call back karta"** 💼🥰
+      **"Kaam kar raha, free ho kar call back karta"** 💼🥰
 
-    **"Call?"** 📞
+      **"Call?"** 📞
 
-    """)
-st.markdown('</div>', unsafe_allow_html=True)
-st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-st.markdown("### Texts That Show how I share my problems  🙈💕")
-st.markdown("""
-    **"Mamu aj chachu ny dant diya "** 😤
+       """)
+      st.markdown('</div>', unsafe_allow_html=True)
+      st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+      st.markdown("### Texts That Show how I share my problems  🙈💕")
+      st.markdown("""
+      **"Mamu aj chachu ny dant diya "** 😤
     
 
-    **"Mujhe kch passy chaey thy mamu"** 🙊
+      **"Mujhe kch passy chaey thy mamu"** 🙊
 
-    **"mamu mujy assignment karnii haii ap kar dain naw "** 😡
+      **"mamu mujy assignment karnii haii ap kar dain naw "** 😡
 
-    **"mamu ya check kar dain thk bani haii"** 🥺
+      **"mamu ya check kar dain thk bani haii"** 🥺
     
-    """)
-st.markdown('</div>', unsafe_allow_html=True)
-st.markdown('<div class="white-box">', unsafe_allow_html=True)
-st.markdown("""
-    I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
-    Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
+      """)
+      st.markdown('</div>', unsafe_allow_html=True)
+      st.markdown('<div class="white-box">', unsafe_allow_html=True)
+      st.markdown("""
+      I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
+      Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
 
-    I will choose you in every new version too. 🔄❤️
-    I only trust you, i know in every phase of life you always stand with me. 🫶🌎
-    You never let me down. And forever you take a good decision for my best life✨️
+      I will choose you in every new version too. 🔄❤️
+      I only trust you, i know in every phase of life you always stand with me. 🫶🌎
+      You never let me down. And forever you take a good decision for my best life✨️
 
-    """)
-st.markdown('</div>', unsafe_allow_html=True)
+      """)
+      st.markdown('</div>', unsafe_allow_html=True)
 if st.button("🎁 Tap Here - Surprise Hai"):
         try:
            img = Image.open("mamu.jpg")
