@@ -68,14 +68,12 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
 
 *With all my love and respect,*
 *Your Niece* 🩷✨️
-    
-      
     """)
- st.markdown('</div>', unsafe_allow_html=True)
+st.markdown('</div>', unsafe_allow_html=True)
 
- st.markdown('<div class="pink-box">', unsafe_allow_html=True)
- st.markdown("### Texts That gives me Courage🫶🌏")
- st.markdown("""
+st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+st.markdown("### Texts That gives me Courage🫶🌏")
+st.markdown("""
     **"beti thanda dhood pee kar so jao✨️🫶"** 😴
     
     **"tension q leti ho betii "**🫀
