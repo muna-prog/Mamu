@@ -70,53 +70,53 @@ else:
       *Your Niece* 🩷✨️
       
        """)
-      st.markdown('</div>', unsafe_allow_html=True)
+       st.markdown('</div>', unsafe_allow_html=True)
 
-      st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-      st.markdown("### Texts That gives me Courage🫶🌏")
-      st.markdown("""
-      **"beti thanda dhood pee kar so jao✨️🫶"** 😴
+       st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+       st.markdown("### Texts That gives me Courage🫶🌏")
+       st.markdown("""
+       **"beti thanda dhood pee kar so jao✨️🫶"** 😴
     
-      **"tension q leti ho betii "**🫀
+       **"tension q leti ho betii "**🫀
 
-      **"beti main sb sambhal ln ga"** 📵💪
+       **"beti main sb sambhal ln ga"** 📵💪
 
-      **"Allah sb khair karain gy mera beta"** 🌎🫶
+       **"Allah sb khair karain gy mera beta"** 🌎🫶
 
-      **"Darood pak parho dill ko sakon mily ga"** ✨️🫀
+       **"Darood pak parho dill ko sakon mily ga"** ✨️🫀
 
-      **"Kaam kar raha, free ho kar call back karta"** 💼🥰
+       **"Kaam kar raha, free ho kar call back karta"** 💼🥰
 
-      **"Call?"** 📞
+       **"Call?"** 📞
+
+        """)
+       st.markdown('</div>', unsafe_allow_html=True)
+       st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+       st.markdown("### Texts That Show how I share my problems  🙈💕")
+       st.markdown("""
+       **"Mamu aj chachu ny dant diya "** 😤
+    
+
+       **"Mujhe kch passy chaey thy mamu"** 🙊
+
+       **"mamu mujy assignment karnii haii ap kar dain naw "** 😡
+
+       **"mamu ya check kar dain thk bani haii"** 🥺
+    
+       """)
+       st.markdown('</div>', unsafe_allow_html=True)
+       st.markdown('<div class="white-box">', unsafe_allow_html=True)
+       st.markdown("""
+       I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
+       Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
+
+       I will choose you in every new version too. 🔄❤️
+       I only trust you, i know in every phase of life you always stand with me. 🫶🌎
+       You never let me down. And forever you take a good decision for my best life✨️
 
        """)
-      st.markdown('</div>', unsafe_allow_html=True)
-      st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-      st.markdown("### Texts That Show how I share my problems  🙈💕")
-      st.markdown("""
-      **"Mamu aj chachu ny dant diya "** 😤
-    
-
-      **"Mujhe kch passy chaey thy mamu"** 🙊
-
-      **"mamu mujy assignment karnii haii ap kar dain naw "** 😡
-
-      **"mamu ya check kar dain thk bani haii"** 🥺
-    
-      """)
-      st.markdown('</div>', unsafe_allow_html=True)
-      st.markdown('<div class="white-box">', unsafe_allow_html=True)
-      st.markdown("""
-      I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
-      Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
-
-      I will choose you in every new version too. 🔄❤️
-      I only trust you, i know in every phase of life you always stand with me. 🫶🌎
-      You never let me down. And forever you take a good decision for my best life✨️
-
-      """)
-      st.markdown('</div>', unsafe_allow_html=True)
-      if st.button("🎁 Tap Here - Surprise Hai"):
+       st.markdown('</div>', unsafe_allow_html=True)
+       if st.button("🎁 Tap Here - Surprise Hai"):
         try:
            img = Image.open("mamu.jpg")
            st.image(img, caption="Our Fav Moment ✨️👩‍🎓", width=300)
