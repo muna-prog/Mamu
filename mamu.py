@@ -89,10 +89,10 @@ st.markdown("""
     **"Call?"** 📞
 
     """)
- st.markdown('</div>', unsafe_allow_html=True)
- st.markdown('<div class="pink-box">', unsafe_allow_html=True)
- st.markdown("### Texts That Show how I share my problems  🙈💕")
- st.markdown("""
+st.markdown('</div>', unsafe_allow_html=True)
+st.markdown('<div class="pink-box">', unsafe_allow_html=True)
+st.markdown("### Texts That Show how I share my problems  🙈💕")
+st.markdown("""
     **"Mamu aj chachu ny dant diya "** 😤
     
 
