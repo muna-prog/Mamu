@@ -117,10 +117,11 @@ else:
        """)
        st.markdown('</div>', unsafe_allow_html=True)
        if st.button("🎁 Tap Here - Surprise Hai"):
+          st.markdown("""
        <style>
        @keyframes fall {
-            0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
-           100% { transform: translateY(600px) rotate(360deg); opacity: 0; }
+          0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+          100% { transform: translateY(600px) rotate(360deg); opacity: 0; }
        }
       .heart { position: fixed; top: -50px; font-size: 35px; animation: fall 3s linear infinite; z-index: 9999; }
       </style>
