@@ -117,12 +117,32 @@ else:
        """)
        st.markdown('</div>', unsafe_allow_html=True)
        if st.button("🎁 Tap Here - Surprise Hai"):
-        try:
-           img = Image.open("mamu.jpg")
-           st.image(img, caption="Our Fav Moment ✨️👩‍🎓", width=300)
-        except:
-           st.write("")
-           st.success("Thank-you & Love u Forever! ❤️")
-           st.write("From Your Muna👩‍🎓-")
+       <style>
+       @keyframes fall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+           100% { transform: translateY(600px) rotate(360deg); opacity: 0; }
+       }
+      .heart { position: fixed; top: -50px; font-size: 35px; animation: fall 3s linear infinite; z-index: 9999; }
+      </style>
+      <div class="heart" style="left:10%">💖</div>
+      <div class="heart" style="left:25%; animation-delay:0.5s">💗</div>
+      <div class="heart" style="left:40%; animation-delay:1s">💕</div>
+      <div class="heart" style="left:55%; animation-delay:0.2s">💖</div>
+      <div class="heart" style="left:70%; animation-delay:0.8s">💗</div>
+      <div class="heart" style="left:85%; animation-delay:0.4s">💕</div>
+      <div class="heart" style="left:50%; animation-delay:1.2s">❤️</div>
+      """, unsafe_allow_html=True) 
+        
+          st.audio("alfaaz.mp3", autoplay=True)
+    
+
+          st.markdown("### 🎵 Alfaaz - For Mamu💖")
+          try:
+            img = Image.open("mamu.jpg")
+            st.image(img, caption="Our Fav Moment ✨️👩‍🎓", width=300)
+          except:
+            st.write("")
+            st.success("Thank-you & Love u Forever! ❤️")
+            st.write("From Your Muna👩‍🎓-")
 st.markdown("---")
 st.markdown("Made with all my love - Muna ❤️")
