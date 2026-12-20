@@ -103,10 +103,9 @@ st.markdown("""
     **"mamu ya check kar dain thk bani haii"** 🥺
     
     """)
- st.markdown('</div>', unsafe_allow_html=True)
-
- st.markdown('<div class="white-box">', unsafe_allow_html=True)
- st.markdown("""
+st.markdown('</div>', unsafe_allow_html=True)
+st.markdown('<div class="white-box">', unsafe_allow_html=True)
+st.markdown("""
     I know, I am a little childish sometimes. Thori si ziddi, thori si dramatic. Lekin ye sab isliye hai kyunki ap mere liye important ho. 🫠❤️
     Thank you for handling my childish side with so much patience. Ap gussa nahi karte, . Aur isi liye ap mera bht khayal karty  ho. 🫶
 
@@ -115,7 +114,7 @@ st.markdown("""
     You never let me down. And forever you take a good decision for my best life✨️
 
     """)
-  st.markdown('</div>', unsafe_allow_html=True)
+st.markdown('</div>', unsafe_allow_html=True)
 
     if st.button("🎁 Tap Here - Surprise Hai"):
         try:
@@ -125,7 +124,5 @@ st.markdown("""
            st.write("")
            st.success("Thank-you & Love u Forever! ❤️")
            st.write("From Your Muna👩‍🎓-")
-
-    st.markdown("---")
-    
-    st.markdown("Made with all my love - Muna ❤️")
+st.markdown("---")
+st.markdown("Made with all my love - Muna ❤️")
