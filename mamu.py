@@ -33,7 +33,7 @@ if not st.session_state.opened:
     st.markdown("# Thank_You")
     st.markdown("##  Sir G ❣️")
     st.markdown("<br>", unsafe_allow_html=True)
-    st.markdown("# 🍒🍒🍒🍒🍒🍒🍒")
+    st.markdown("# 🍒🍒🍒🍒🍒🍒")
     st.markdown("###👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓👩‍🎓")
     st.markdown("<br>", unsafe_allow_html=True)
     st.markdown("**SURPRISE FOR YOU...**")
@@ -42,8 +42,9 @@ if not st.session_state.opened:
        st.rerun()
        st.markdown("")
        st.markdown("From Your Niece✨️")
-
-    else:
+    
+    
+else:
        st.markdown("### 🌎🌻🌻🌸⚘️⚘️")
        st.title("For You, Just Because🫀")
        st.markdown("**My Supporter🙌, My Gardian🫶**")
@@ -51,7 +52,7 @@ if not st.session_state.opened:
 
     st.markdown('<div class="white-box">', unsafe_allow_html=True)
     st.markdown("""
-    Dear Mamu,*
+    *Dear Mamu,*
 
 Today, as I stand here as a graduate, my heart is overflowing with gratitude, and there is only one person I want to thank from the depths of my soul — YOU! 🎓✨
 
@@ -68,12 +69,12 @@ I love you so much, Mamu! You are my hero, today, tomorrow, and forever! 🦸‍
 *With all my love and respect,*
 *Your Niece* 🩷✨️
     
-      🫂
+      
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
     st.markdown('<div class="pink-box">', unsafe_allow_html=True)
-    st.markdown("### Texts That gives me Courage😂📱")
+    st.markdown("### Texts That gives me Courage🫶🌏")
     st.markdown("""
     **"beti thanda dhood pee kar so jao✨️🫶"** 😴
     
